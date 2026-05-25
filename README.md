@@ -112,7 +112,7 @@ app/
 ## Clone Repository
 
 ```bash
-git clone <your_repo_url>
+git clone https://github.com/HimanshuMNirmal/XAUUSD-ETL.git
 cd xauusd-data-pipeline
 ```
 
